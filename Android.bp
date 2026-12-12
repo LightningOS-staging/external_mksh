@@ -321,6 +321,7 @@ cc_binary {
             ],
         },
     },
+    ota_recovery_ramdisk_available: true,
 }
 
 cc_binary {
